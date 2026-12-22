@@ -1,0 +1,31 @@
+added 186 packages in 3m
+#12 [web build 4/7] RUN npm ci --no-audit --no-fund
+#16 [api 3/6] COPY api/requirements.lock .
+#17 [api 4/6] RUN pip install --no-cache-dir -r requirements.lock
+#12 [web build 4/7] RUN npm ci --no-audit --no-fund
+#12 [web build 4/7] RUN npm ci --no-audit --no-fund
+#12 [web build 4/7] RUN npm ci --no-audit --no-fund
+#12 15.18 added 187 packages in 15s
+#24 [web build 7/7] RUN npm run lint && npm run typecheck && npm run build
+#24 0.479 > lint
+#24 0.479 > eslint .
+#24 3.010 > typecheck
+#24 3.010 > tsc --noEmit
+#24 6.051 > build
+#24 6.051 > next build --webpack
+#24 6.433 ▲ Next.js 16.5.3 (webpack)
+#24 16.75 ✓ Compiled successfully in 7.2s
+#24 19.45   Finished TypeScript in 2.7s ...
+#24 31.59 └ ƒ /api/[...path]
+001 (head)
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present
+EXE002 The file is executable but no shebang is present

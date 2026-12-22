@@ -1,0 +1,19 @@
+#11 [web build 4/7] RUN npm ci --no-audit --no-fund
+#14 [web build 7/7] RUN npm run lint && npm run typecheck && npm run build
+#14 0.430 > lint
+#14 0.430 > eslint .
+#18 [api 3/6] COPY api/requirements.lock .
+#19 [api 4/6] RUN pip install --no-cache-dir -r requirements.lock
+#14 [web build 7/7] RUN npm run lint && npm run typecheck && npm run build
+#14 [web build 7/7] RUN npm run lint && npm run typecheck && npm run build
+#14 [web build 7/7] RUN npm run lint && npm run typecheck && npm run build
+#14 2.866 > typecheck
+#14 2.866 > tsc --noEmit
+#14 5.159 > build
+#14 5.159 > next build --webpack
+#14 5.489 ▲ Next.js 16.5.3 (webpack)
+#14 13.02 ✓ Compiled successfully in 5.4s
+#14 15.33   Finished TypeScript in 2.3s ...
+#14 25.49 └ ƒ /api/[...path]
+ Image conciliacao-vendas-repasses-api Built
+ Image conciliacao-vendas-repasses-web Built

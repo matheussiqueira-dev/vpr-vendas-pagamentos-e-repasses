@@ -1,0 +1,7 @@
+repasse_id,pagamento_id,data_repasse,valor_liquido
+R-A,P-A,2026-11-01,97.00
+R-D,P-D,2026-11-02,115.00
+R-E,P-E,2026-11-03,72.00
+R-F,P-F,2026-11-04,58.00
+R-G,P-G,2026-11-04,40.00
+R-H,P-H,2026-11-05,85.00

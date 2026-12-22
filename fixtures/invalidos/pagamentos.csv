@@ -1,0 +1,2 @@
+pagamento_id,venda_id,data_pagamento,valor_bruto,tarifa
+P-A,A,2026-10-01,100.00,100.01

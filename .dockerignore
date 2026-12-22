@@ -1,0 +1,17 @@
+**
+!api/
+!api/**
+!web/
+!web/**
+!fixtures/
+!fixtures/**
+**/node_modules
+**/.next
+**/__pycache__
+**/.ruff_cache
+**/.pytest_cache
+**/*.tsbuildinfo
+web/test-results
+web/playwright-report
+web/public/exemplos
+web/next-env.d.ts

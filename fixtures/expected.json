@@ -1,0 +1,9 @@
+{
+  "summary": {"cases":8,"matched":1,"divergent":7,"occurrences":8,"open":8,"reviewed":0,"gross_diff":-1500,"net_diff":-300},
+  "cases": {
+    "A": [], "B": ["PAGAMENTO_AUSENTE"], "C": ["REPASSE_AUSENTE"],
+    "D": ["LIQUIDO_DIVERGENTE"], "E": ["BRUTO_DIVERGENTE"],
+    "F": ["PAGAMENTO_SEM_VENDA"], "G": ["REPASSE_SEM_PAGAMENTO"],
+    "H": ["BRUTO_DIVERGENTE", "LIQUIDO_DIVERGENTE"]
+  }
+}
